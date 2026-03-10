@@ -17,7 +17,7 @@ class MainActivity : AppCompatActivity() {
 
         clickBtn?.setOnClickListener {
             Toast.makeText(this@Mainactivity,
-                "button clicked", Toast.LENGTH_LONG).show()
+                "Button clicked", Toast.LENGTH_LONG).show()
         }
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
