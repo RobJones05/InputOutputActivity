@@ -12,7 +12,7 @@ import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 
 class MainActivity : AppCompatActivity() {
-    @SuppressLint("MissingInflatedId")
+    @SuppressLint("MissingInflatedId", "WrongViewCast")
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
@@ -21,7 +21,7 @@ class MainActivity : AppCompatActivity() {
         //
         val clickBtn = findViewById<Button>(R.id.clickBtn)
         val welcomeTxt = findViewById<TextView>(R.id.DisplayTxt)
-        val nameTxtField = findViewById<EditText>(R.id.nameTxt)
+        val nameTxtField = findViewById<EditText>(R.id.textView)
         
         
         clickBtn?.setOnClickListener {
