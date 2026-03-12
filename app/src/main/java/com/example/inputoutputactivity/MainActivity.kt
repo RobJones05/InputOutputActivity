@@ -18,12 +18,12 @@ class MainActivity : AppCompatActivity() {
         enableEdgeToEdge()
         setContentView(R.layout.activity_main)
 
-        //
+        // added values
         val clickBtn = findViewById<Button>(R.id.clickBtn)
         val welcomeTxt = findViewById<TextView>(R.id.DisplayTxt)
         val nameTxtField = findViewById<EditText>(R.id.textView)
         
-        
+        //
         clickBtn?.setOnClickListener {
             Toast.makeText(this@MainActivity,
                 "Button clicked", Toast.LENGTH_LONG).show()
