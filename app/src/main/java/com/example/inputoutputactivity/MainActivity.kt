@@ -27,11 +27,13 @@ class MainActivity : AppCompatActivity() {
         val zuluSwitch = findViewById<Switch>(R.id.zuluSwitch)
         clickBtn?.setOnClickListener{
             var greeting: String
+            var age =20
             if (zuluSwitch.isChecked) {
                 greeting = "Sawubona, ${nameTxtField.text}!"
             } else {
-                if (nameTxtField.text.toString() == "Bob" ||
-                    nameTxtField.text.toString() == "Bobby") {
+                if ((nameTxtField.text.toString() == "Bob" ||
+                    nameTxtField.text.toString() == "Bobby")
+                    && age > 20) {
                     greeting = "Yo, ${welcomeTxt.text}!"
                 } else {
                 greeting = "Greetings, ${nameTxtField.text}!"
