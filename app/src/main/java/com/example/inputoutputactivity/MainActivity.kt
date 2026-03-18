@@ -4,6 +4,7 @@ import android.annotation.SuppressLint
 import android.os.Bundle
 import android.widget.Button
 import android.widget.EditText
+import android.widget.Switch
 import android.widget.TextView
 import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
@@ -22,7 +23,19 @@ class MainActivity : AppCompatActivity() {
         val clickBtn = findViewById<Button>(R.id.clickBtn)
         val welcomeTxt = findViewById<TextView>(R.id.DisplayTxt)
         val nameTxtField = findViewById<EditText>(R.id.textView)
+
+        val zuluSwitch = findViewById<Switch>(R.id.zuluSwitch)
+        clickBtn?.setOnClickListener{
+            var greeting: String
+            if (zuluSwitch.isChecked) {
+                greeting = "Sawubona, ${nameTxtField.text}!"
+            } else {
+                greeting = "Greetings, ${nameTxtField.text}!"
+            }
+            welcomeTxt.text = greeting
+        }
         
+        if (nameTxtField.text.toString() == "")
         //
         clickBtn?.setOnClickListener {
             Toast.makeText(this@MainActivity,
