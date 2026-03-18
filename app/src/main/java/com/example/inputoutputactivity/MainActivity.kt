@@ -30,12 +30,17 @@ class MainActivity : AppCompatActivity() {
             if (zuluSwitch.isChecked) {
                 greeting = "Sawubona, ${nameTxtField.text}!"
             } else {
+                if (nameTxtField.text.toString() == "Bob" ||
+                    nameTxtField.text.toString() == "Bobby") {
+                    greeting = "Yo, ${welcomeTxt.text}!"
+                } else {
                 greeting = "Greetings, ${nameTxtField.text}!"
             }
             welcomeTxt.text = greeting
+            }
         }
         
-        if (nameTxtField.text.toString() == "")
+
         //
         clickBtn?.setOnClickListener {
             Toast.makeText(this@MainActivity,
