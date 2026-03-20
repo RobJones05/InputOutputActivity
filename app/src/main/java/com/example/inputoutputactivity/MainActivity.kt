@@ -2,8 +2,10 @@ package com.example.inputoutputactivity
 
 import android.annotation.SuppressLint
 import android.os.Bundle
+import android.widget.ArrayAdapter
 import android.widget.Button
 import android.widget.EditText
+import android.widget.Spinner
 import android.widget.Switch
 import android.widget.TextView
 import android.widget.Toast
@@ -37,10 +39,23 @@ class MainActivity : AppCompatActivity() {
         val clickBtn = findViewById<Button>(R.id.clickBtn)
         val welcomeTxt = findViewById<TextView>(R.id.DisplayTxt)
         val nameTxtField = findViewById<EditText>(R.id.editName)
+        val langSpin = findViewById<Spinner>(R.id.languageSpin)
+
+        // set up spinner options
+        val languageSpinner = findViewById<Spinner>(R.id.languageSpin)
+        languageSpinner.adapter = ArrayAdapter<MainActivity.Languages>(this,
+            android.R.layout.simple_list_item_1, Languages.values()
+        )
 
         val zuluSwitch = findViewById<Switch>(R.id.zuluSwitch)
         clickBtn?.setOnClickListener{
-            var greeting: String
+            var greeting: String = ""
+            var name = nameTxtField.text.toString()
+            var language = languageSpinner.selectedItem as Languages
+            when (language){
+                Languages.ZULU -> greeting = "Sawubona, $name"
+                else -> greeting = "Greetings, $name"
+            }
             var age =20
 //            if (zuluSwitch.isChecked) {
 //                greeting = "Sawubona, ${nameTxtField.text}!"
