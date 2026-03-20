@@ -43,4 +43,11 @@
         tools:layout_editor_absoluteX="87dp"
         tools:layout_editor_absoluteY="73dp" />
 
+    <Spinner
+        android:id="@+id/languageSpin"
+        android:layout_width="353dp"
+        android:layout_height="40dp"
+        tools:layout_editor_absoluteX="27dp"
+        tools:layout_editor_absoluteY="188dp" />
+
 </androidx.constraintlayout.widget.ConstraintLayout>

@@ -42,27 +42,27 @@ class MainActivity : AppCompatActivity() {
         clickBtn?.setOnClickListener{
             var greeting: String
             var age =20
-            if (zuluSwitch.isChecked) {
-                greeting = "Sawubona, ${nameTxtField.text}!"
-            } else {
-                if ((nameTxtField.text.toString() == "Bob" ||
-                    nameTxtField.text.toString() == "Bobby")
-                    && age > 20) {
-                    greeting = "Yo, ${welcomeTxt.text}!"
-                } else {
-                greeting = "Greetings, ${nameTxtField.text}!"
-            }
-            welcomeTxt.text = greeting
-            }
-        }
-        
-
-        //
-        clickBtn?.setOnClickListener {
-            Toast.makeText(this@MainActivity,
-                "Button clicked", Toast.LENGTH_LONG).show()
-            
-            welcomeTxt.text = "Welcome ${nameTxtField.text}"
+//            if (zuluSwitch.isChecked) {
+//                greeting = "Sawubona, ${nameTxtField.text}!"
+//            } else {
+//                if ((nameTxtField.text.toString() == "Bob" ||
+//                    nameTxtField.text.toString() == "Bobby")
+//                    && age > 20) {
+//                    greeting = "Yo, ${welcomeTxt.text}!"
+//                } else {
+//                greeting = "Greetings, ${nameTxtField.text}!"
+//            }
+//            welcomeTxt.text = greeting
+//            }
+//        }
+//
+//
+//        //
+//        clickBtn?.setOnClickListener {
+//            Toast.makeText(this@MainActivity,
+//                "Button clicked", Toast.LENGTH_LONG).show()
+//
+//            welcomeTxt.text = "Welcome ${nameTxtField.text}"
         }
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
