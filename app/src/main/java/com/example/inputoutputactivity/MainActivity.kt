@@ -13,7 +13,21 @@ import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 
 class MainActivity : AppCompatActivity() {
-    @SuppressLint("MissingInflatedId", "WrongViewCast")
+
+    enum class Languages {
+        ENGLISH,
+        NDEBELE,
+        PEDI,
+        SOTHO,
+        SWATI,
+        TSONGA,
+        TSWANA,
+        VENDA,
+        XHOSA,
+        ZULU,
+        AFRIKAANS
+
+    }
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
@@ -22,7 +36,7 @@ class MainActivity : AppCompatActivity() {
         // added values
         val clickBtn = findViewById<Button>(R.id.clickBtn)
         val welcomeTxt = findViewById<TextView>(R.id.DisplayTxt)
-        val nameTxtField = findViewById<EditText>(R.id.textView)
+        val nameTxtField = findViewById<EditText>(R.id.editName)
 
         val zuluSwitch = findViewById<Switch>(R.id.zuluSwitch)
         clickBtn?.setOnClickListener{
